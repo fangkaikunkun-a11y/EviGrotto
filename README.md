@@ -1,7 +1,9 @@
-# EviGrotto
+# EviGrotto for Evidence-Constrained Virtual Restoration of Missing Heads in Chinese Grotto Sculptures
 
-EviGrotto is an evidence-constrained workflow for the virtual restoration of missing heads in Chinese grotto sculptures.
+## Overview
 
-## Code availability
+This is the official repository for EviGrotto. Our system combines visible features of a surviving sculpture with archaeological evidence from multiple sources to guide the virtual reconstruction of its missing head. Region-fidelity blending preserves the original image outside the restored area.
 
-The code has not yet been uploaded. The planned release includes the workflow orchestration code, prompt templates, the implementation of exterior region-fidelity blending, and evaluation scripts for VISC, GEOC, and AAC.
+## Status
+
+⏳ **Code release pending.** We plan to release the workflow code, prompt templates, region-fidelity blending implementation, and evaluation scripts for visual, geometric, and archaeological attribute consistency in this repository.
